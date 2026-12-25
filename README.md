@@ -2,7 +2,7 @@
 
 I build embedded software for radios: board bring-up, drivers and real-time signal processing. MS Electrical Engineering at Arizona State University, graduating May 2027. Looking for full-time embedded, wireless or DSP roles.
 
-**Portfolio with results and reports: https://puneet65445.github.io**
+**Portfolio: https://puneet65445.github.io**
 
 ## Projects
 
